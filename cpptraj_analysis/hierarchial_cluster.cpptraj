@@ -1,7 +1,7 @@
 parm ../V1/s10_peptide.prmtop
-trajin ../V1/MD/50ns.nc
-trajin ../V2.1/MD/50ns.nc
-trajin ../V3/MD/50ns.nc
+trajin ../200ns/V1/MD/200ns.nc
+trajin ../200ns/V2.1/MD/200ns.nc
+trajin ../200ns/V3/MD/200ns.nc
 trajin ../V4/MD/50ns.nc
 trajin ../V5/MD/50ns.nc
 trajin ../V6/MD/50ns.nc
