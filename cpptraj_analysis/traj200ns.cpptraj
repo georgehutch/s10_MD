@@ -1,0 +1,26 @@
+parm *.prmtop
+trajin md10.nc
+trajin md20.nc
+trajin md30.nc
+trajin md40.nc
+trajin md50.nc
+trajin md60.nc
+trajin md70.nc
+trajin md80.nc
+trajin md90.nc
+trajin md100.nc
+trajin md110.nc
+trajin md120.nc
+trajin md130.nc
+trajin md140.nc
+trajin md150.nc
+trajin md160.nc
+trajin md170.nc
+trajin md180.nc
+trajin md190.nc
+trajin md200.nc
+autoimage
+trajout 200ns.nc
+run
+quit
+
