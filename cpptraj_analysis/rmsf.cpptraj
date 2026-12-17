@@ -1,5 +1,5 @@
 parm *.prmtop
-trajin 50ns.nc
+trajin 50ns.nc #trajin 200ns.nc
 rms first :1-32
 average crdset MyAvgStructure
 run
